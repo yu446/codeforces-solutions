@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+ 
+int main() {
+    int t;
+    cin >> t;
+    while (t--) {
+        int n;
+        cin >> n;
+        int x = n / 2;
+        int y = n - x;
+        cout << x * y << '
+';
+    }
+    return 0;
+}
